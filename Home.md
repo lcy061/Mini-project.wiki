@@ -17,7 +17,7 @@
 **3. 협업**
 + [역할 분담](https://github.com/lcy061/Mini-project/issues/2)
 + [상의 일정](https://github.com/lcy061/Mini-project/issues/6)
-+ 개발 일지
++ [개발 일지](https://github.com/lcy061/Mini-project/wiki/%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
 + 프로젝트 참여자
 
 ## Team Member
