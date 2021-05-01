@@ -5,7 +5,7 @@
 ![](https://cdn.pixabay.com/photo/2019/04/24/21/55/cinema-4153289_1280.jpg)
 
 ## 목차
-0. [Home](https://github.com/lcy061/Mini-project)
+0. [Home](https://github.com/lcy061/Mini-project/wiki)
 
 **1. 프로젝트 소개**
 + [Mini Project 주제](https://github.com/lcy061/Mini-project/issues/1)
