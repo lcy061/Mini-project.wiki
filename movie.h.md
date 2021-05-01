@@ -1,4 +1,5 @@
-`#include <stdio.h> 
+<pre> <code> 
+#include <stdio.h> 
 
 typedef struct {
   char movie_name[100];
@@ -27,4 +28,5 @@ int loadData(Movie *s);
 void searchMovie(Movie *s, int count);
 void searchStar(Movie *s, int count);
 void searchDirector(Movie *s, int count);
-void searchGenre(Movie *s, int count);`
+void searchGenre(Movie *s, int count);
+</code> </pre>
