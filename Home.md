@@ -1,0 +1,25 @@
+# TEAM PROJECT (Mini Project)
+
+## 영화 정보 관리 프로그램
+
+![](https://cdn.pixabay.com/photo/2019/04/24/21/55/cinema-4153289_1280.jpg)
+
+## 목차
+0. [Home](https://github.com/lcy061/Mini-project/wiki/_new)
+
+1. 프로젝트 소개
++ [Mini Project 주제](https://github.com/lcy061/Mini-project/issues/1)
++ Mini Project 기능 설명
+
+2. 소스
++ [movie.h](https://github.com/lcy061/Mini-project/blob/main/movie.h)
+
+3. 협업
++ [역할 분담](https://github.com/lcy061/Mini-project/issues/2)
++ [상의 일정](https://github.com/lcy061/Mini-project/issues/6)
++ 개발 일지
++ 프로젝트 참여자
+
+## Team Member
+1. 이찬용(Icy061)
+2. 홍예지(Hong-YeJi)
