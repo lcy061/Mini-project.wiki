@@ -1,5 +1,5 @@
 
-<pre> <code> #include <stdio.h> 
+<pre> <code> #include \<stdio.h\> 
 
 typedef struct {
   char movie_name[100];
