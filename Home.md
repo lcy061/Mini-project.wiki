@@ -9,7 +9,7 @@
 
 **1. 프로젝트 소개**
 + [Mini Project 주제](https://github.com/lcy061/Mini-project/issues/1)
-+ Mini Project 기능 설명
++ [Mini Project 기능 설명](https://github.com/lcy061/Mini-project/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%EB%8A%A5-%EC%84%A4%EB%AA%85)
 
 **2. 소스**
 + [movie.h](https://github.com/lcy061/Mini-project/blob/main/movie.h)
