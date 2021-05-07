@@ -13,6 +13,7 @@
 
 **2. 소스**
 + [movie.h](https://github.com/lcy061/Mini-project/blob/main/movie.h)
++ [함수 기능](https://github.com/lcy061/Mini-project/wiki/%ED%95%A8%EC%88%98-%EA%B8%B0%EB%8A%A5-%EC%84%A4%EB%AA%85)
 
 **3. 협업**
 + [역할 분담](https://github.com/lcy061/Mini-project/wiki/%EC%97%AD%ED%95%A0%EB%B6%84%EB%8B%B4)
