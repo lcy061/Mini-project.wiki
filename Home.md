@@ -13,8 +13,8 @@
 
 **2. 소스**
 + [movie.h](https://github.com/lcy061/Mini-project/blob/main/movie.h)
-+ [movie.c] (https://github.com/lcy061/Mini-project/blob/main/movie.c)
-+ [main.c] (https://github.com/lcy061/Mini-project/blob/main/main.c)
++ [movie.c](https://github.com/lcy061/Mini-project/blob/main/movie.c)
++ [main.c](https://github.com/lcy061/Mini-project/blob/main/main.c)
 + [함수 기능](https://github.com/lcy061/Mini-project/wiki/%ED%95%A8%EC%88%98-%EA%B8%B0%EB%8A%A5-%EC%84%A4%EB%AA%85)
 
 **3. 협업**
