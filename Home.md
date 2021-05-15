@@ -17,6 +17,7 @@
 + [manager.c](https://github.com/lcy061/Mini-project/blob/main/manager.c)
 + [main.c](https://github.com/lcy061/Mini-project/blob/main/main.c)
 + [함수 기능](https://github.com/lcy061/Mini-project/wiki/%ED%95%A8%EC%88%98-%EA%B8%B0%EB%8A%A5-%EC%84%A4%EB%AA%85)
++ [함수 기능 확인 결과 화면](https://github.com/lcy061/Mini-project/wiki/%ED%95%A8%EC%88%98-%EA%B8%B0%EB%8A%A5%EC%9D%84-%EA%B0%84%EB%8B%A8%ED%95%98%EA%B2%8C-%ED%99%95%EC%9D%B8%ED%95%A0-%EC%88%98-%EC%9E%88%EB%8A%94-%EA%B2%B0%EA%B3%BC-%ED%99%94%EB%A9%B4)
 
 **3. 협업**
 + [역할 분담](https://github.com/lcy061/Mini-project/wiki/%EC%97%AD%ED%95%A0%EB%B6%84%EB%8B%B4)
